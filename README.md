@@ -1,6 +1,6 @@
 # Restart Required to Update: The Honest One
 
-One brutally honest update-popup line about 40 unsaved tabs, written to /output/entry.txt by main.ts.
+One brutally honest update-popup line: all 40 tabs come back except the parking ticket appeal you just finished. Written to /output/entry.txt by main.ts.
 
 Submitted to the make.fun bounty [u-bryanphan-restart-required-to-update-the-honest-one-38780de7](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7).
 
